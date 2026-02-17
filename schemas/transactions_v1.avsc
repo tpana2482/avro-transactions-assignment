@@ -1,0 +1,11 @@
+{
+  "type": "record",
+  "name": "TransactionV1",
+  "fields": [
+    { "name": "id", "type": "long" },
+    { "name": "event_time", "type": "string" },
+    { "name": "user_email", "type": "string" },
+    { "name": "amount", "type": "double" }
+  ]
+}
+

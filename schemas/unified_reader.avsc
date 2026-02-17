@@ -1,0 +1,12 @@
+{
+  "type": "record",
+  "name": "TransactionUnified",
+  "fields": [
+    { "name": "id", "type": "long" },
+    { "name": "event_time", "type": "string" },
+    { "name": "total_amount", "type": "double", "aliases": ["amount"] },
+    { "name": "user_email", "type": ["null","string"], "default": null },
+    { "name": "currency", "type": ["null","string"], "default": null }
+  ]
+}
+
